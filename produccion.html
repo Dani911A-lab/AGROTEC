@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Producción</title>
+
+    <link rel="stylesheet" href="produccion.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <button id="volver">←</button>
+
+        <h1>🌱 Producción</h1>
+
+    </header>
+
+    <div class="contenido">
+
+        <section class="contenedor">
+
+            <div class="semana">
+
+                Semana Actual:
+                <span id="numeroSemana">27</span>
+
+            </div>
+
+            <div id="listaHaciendas">
+
+                <!-- Se llena automáticamente desde produccion.js -->
+
+            </div>
+
+        </section>
+
+        <footer class="totales">
+
+            <div class="filaTotal">
+                <span>TOTAL EL ORO</span>
+                <span id="totalOro">0 cajas</span>
+            </div>
+
+            <div class="filaTotal">
+                <span>TOTAL PENÍNSULA</span>
+                <span id="totalPeninsula">0 cajas</span>
+            </div>
+
+            <div class="filaTotal totalGeneral">
+                <span>TOTAL GLOBAL</span>
+                <span id="totalGlobal">0 cajas</span>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="produccion.js"></script>
+
+</body>
+
+</html>
